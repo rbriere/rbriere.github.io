@@ -72,6 +72,14 @@
     "observation_location": "The Villages"
   },
   {
+    "description_short": "Fireworks Galaxy - NGC 6946",
+    "description_full": "NGC 6946, the Fireworks Galaxy, is a grand design, face-on intermediate spiral galaxy with a small bright nucleus, whose location in the sky straddles the boundary between the northern constellations of Cepheus and Cygnus. Its distance from Earth is about 25.2 million light-years. NGC 6946 lies within the Virgo Supercluster.",
+    "thumbnail_image": "20260723_ngc6946_fireworks_galaxy_tn.png",
+    "actual_image": "20260723_ngc6946_fireworks_galaxy.png",
+    "observation_date": "20260723",
+    "observation_location": "The Villages"
+  },
+  {
     "description_short": "Andromeda Galaxy (M 31)",
     "description_full": "The Andromeda Galaxy (M 31) is a barred spiral galaxy and is the nearest major galaxy to the Milky Way. It was originally named the Andromeda Nebula and is cataloged as Messier 31, M31, and NGC 224. It is approximately 2.5 million light-years from Earth.",
     "thumbnail_image": "20261013_m031_b_aicolor_tn.png",
