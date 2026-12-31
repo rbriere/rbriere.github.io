@@ -102,5 +102,13 @@
     "actual_image": "20261217_ngc1499_californianebula.png",
     "observation_date": "20261217",
     "observation_location": "The Villages"
+  },
+  {
+    "description_short": "Silver Sliver Galaxy - NGC 891",
+    "description_full": "NGC 891, The Silver Sliver is an edge-on unbarred spiral galaxy about 30 million light-years away in the constellation Andromeda.",
+    "thumbnail_image": "20261230_ngc891_silversliver_tn.png",
+    "actual_image": "20261230_ngc891_silversliver.png",
+    "observation_date": "20261230",
+    "observation_location": "The Villages"
   }
 ]
